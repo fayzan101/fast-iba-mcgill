@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.KotlinApp" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.KotlinApp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/uni_navy</item>
+        <item name="android:navigationBarColor">@color/uni_surface</item>
+    </style>
+
+    <style name="Theme.KotlinApp.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/uni_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.KotlinApp</item>
+    </style>
+
 </resources>
